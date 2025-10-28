@@ -15,9 +15,11 @@ void bubbleSort(char *arr, size_t n, bool (*pairIsInOrder)(char a, char b)){ // 
 bool lettersInOrder(char a, char b){ // Definition of lettersInOrder function
   return tolower((unsigned char)a) <= tolower((unsigned char)b); // case insensitive comparison
 }
+
 bool numbersInOrder(char a, char b){ // Definition of numbersInOrder function
   return a <= b; // numerical comparison
 }
+
 void swap(char *a, char *b){ // Definition of swap function
   char temp = *a; // store value at address a in temp
   *a = *b; // assign value at address b to address a
